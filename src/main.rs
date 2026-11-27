@@ -6,7 +6,7 @@ fn receive_player_attack_dmg() -> f32 {
     random.random_range(12.5..=20.0)
 }
 
-fn receive_defence_multiplier() -> f32 {
+fn receive_defense_multiplier() -> f32 {
     let mut random = rand::rng();
     1.0 / random.random_range(2.0..=4.0)
 }
