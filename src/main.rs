@@ -42,7 +42,7 @@ fn main() {
                     break;
                 };
             }
-            "2" => dmg_taken *= receive_defence_multiplier(),
+            "2" => dmg_taken *= receive_defense_multiplier(),
             "3" => {
                 if potions > 0 {
                     player_hp += 25.0;
